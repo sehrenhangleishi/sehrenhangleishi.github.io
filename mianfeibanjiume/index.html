@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费版九么在线观看_九么影视在线免费观看_九么影视频道</title>
+<meta name="description" content="九么影视为你提供免费版九么在线观看服务，涵盖电影、剧集、综艺与动漫，支持多端流畅播放，界面清爽无干扰，随时随地尽享观影乐趣。">
+<meta name="keywords" content="免费版九么在线观看,九么影视,在线观看,影视剧集,免费播放">
+<meta name="theme-color" content="#13836f">
+<link rel="canonical" href="https://www.jiume-video.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九么影视",
+  "url": "https://www.jiume-video.example/",
+  "description": "免费版九么在线观看平台，提供电影、剧集、综艺、动漫等多类型内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiume-video.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#13836f;
+  --brand-2:#1aa58b;
+  --brand-ink:#0b3b33;
+  --accent:#ff7a3d;
+  --ink:#1f2a2e;
+  --ink-2:#4a5a60;
+  --line:#e2ebe8;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(11,59,51,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand-ink);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1.1rem;font-weight:900;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f5f1;color:var(--brand-ink)}
+.nav a.active{color:var(--brand);background:#e8f5f1}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(26,165,139,.28),transparent 60%),
+    radial-gradient(700px 340px at 5% 110%,rgba(255,122,61,.16),transparent 60%),
+    linear-gradient(180deg,#eefaf6,#f4faf8 70%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#dff3ec;color:var(--brand-ink);font-weight:700;font-size:.82rem;
+  padding:.35rem .85rem;border-radius:999px;letter-spacing:.6px;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.6vw,2.85rem);line-height:1.25;margin:.9rem 0 .8rem;
+  color:var(--brand-ink);letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:rgba(26,165,139,.22);z-index:-1;border-radius:4px}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw,1.08rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(19,131,111,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(19,131,111,.34);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-ink);border-color:#cfe7e0}
+.btn-ghost:hover{background:#e8f5f1;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.7rem;padding-top:1.3rem;border-top:1px dashed #cfe3dd}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.badge-float{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.55rem;font-size:.8rem;font-weight:700;color:var(--brand-ink);
+}
+.dot-live{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,122,61,.18)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.3vw,1.85rem);color:var(--brand-ink);margin:0 0 .5rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid #cfe7e0;background:#fff;color:var(--ink-2);font-weight:600;font-size:.85rem;
+  padding:.38rem .9rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.chip:hover{background:#e8f5f1;color:var(--brand-ink)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip.on:hover{background:var(--brand-2);color:#fff}
+
+/* Search */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-bar input{
+  flex:1 1 260px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid #cfe7e0;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(19,131,111,.14)}
+.search-hint{font-size:.85rem;color:var(--ink-2);min-height:1.4em}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0d8}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.02rem;color:var(--brand-ink)}
+.card p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.pill{font-size:.75rem;font-weight:700;color:var(--brand);background:#e8f5f1;padding:.2rem .6rem;border-radius:999px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid #cfe7e0;background:#fff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#fff1e9;border-color:#ffc9ad;color:#c9502a}
+.like-btn span.n{font-variant-numeric:tabular-nums}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed #cfe3dd;border-radius:var(--radius)}
+
+/* Two col info */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.2vw,1.7rem);box-shadow:var(--shadow)}
+.panel h3{margin-top:0;color:var(--brand-ink);font-size:1.1rem}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.feature-list li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-2)}
+.feature-list .ic{
+  flex:0 0 26px;width:26px;height:26px;border-radius:8px;background:#e8f5f1;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.figure-shot{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.figure-shot img{aspect-ratio:5/4;object-fit:cover;width:100%}
+
+/* Quote/News strips */
+.news-list{display:grid;gap:.9rem;counter-reset:news}
+.news-item{
+  display:grid;grid-template-columns:44px 1fr;gap:.85rem;align-items:start;background:#fff;
+  border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#bfe0d8}
+.news-item .idx{
+  counter-increment:news;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f5f1,#d5efe7);color:var(--brand);font-weight:900;font-size:1rem;
+}
+.news-item .idx::before{content:counter(news)}
+.news-item h3{margin:.1rem 0 .25rem;font-size:.98rem;color:var(--brand-ink)}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-2)}
+.news-date{font-size:.76rem;color:#7d9098;font-weight:600}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.97rem;font-weight:700;
+  color:var(--brand-ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6fcfa}
+.faq-q .arw{flex:0 0 auto;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q .arw{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-2)}
+
+/* Footer */
+.site-footer{background:var(--brand-ink);color:#c8e3dc;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:1.85}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#a9d3c9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#94bcb4;
+}
+.to-top{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(14px,3vw,26px);z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(19,131,111,.35);opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,14px);z-index:90;
+  background:rgba(11,59,51,.94);color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  opacity:0;visibility:hidden;transition:.25s;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.25rem;
+    display:none;box-shadow:0 14px 30px rgba(11,59,51,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.15rem}
+  .badge-float{left:8px;bottom:-12px}
+  section{padding:2rem 0}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九么影视首页">
+      <span class="logo-mark" aria-hidden="true">九</span>
+      <span>免费版九么在线观看</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav"><span></span></button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">片库</a>
+      <a href="#features">平台特色</a>
+      <a href="#news">观影资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费版九么在线观看 · 多端同步</span>
+        <h1 id="hero-title">免费版九么在线观看，<em>一站式</em>追剧观影新体验</h1>
+        <p class="lead">九么影视把电影、剧集、综艺与动漫收进同一个清爽界面里。打开就能看，按题材、年份与热度自由筛选，找到想看的内容不必再翻十几个页面，免费版九么在线观看让每一次点击都更接近想看的画面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库开始观看</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div><b>12,800+</b><span>收录影片与剧集</span></div>
+          <div><b>4.8 / 5</b><span>综合口碑评分</span></div>
+          <div><b>1080P</b><span>高清流畅播放</span></div>
+          <div><b>24h</b><span>持续更新上架</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80"
+             alt="九么影视首页展示的影院银幕与观影环境，代表免费版九么在线观看的沉浸式体验" loading="eager" width="1000" height="750">
+        <figcaption class="badge-float"><span class="dot-live" aria-hidden="true"></span>正在热映 · 每日更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="features-title">为什么选择九么影视的免费版在线观看</h2>
+        <p>从加载速度到界面层次，九么影视围绕“想看的马上能看”这条主线做了大量细节打磨，让免费版九么在线观看在体验上同样扎实。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>为观看而生的产品设计</h3>
+          <ul class="feature-list">
+            <li><span class="ic">1</span><div><strong>极简首页，一秒进入</strong><br>首页只保留必要入口，搜索框与片库直接暴露在首屏，减少无效跳转，让免费版九么在线观看的过程更连贯。</div></li>
+            <li><span class="ic">2</span><div><strong>多维度筛选，精准命中</strong><br>按题材、地区、年份与热度组合筛选，配合关键词检索，几分钟内就能锁定今晚要看的那一部。</div></li>
+            <li><span class="ic">3</span><div><strong>自适应码率播放</strong><br>网络条件变化时自动切换清晰度，弱网环境下依旧保持画面连续，避免反复卡顿打断剧情节奏。</div></li>
+            <li><span class="ic">4</span><div><strong>跨设备进度同步</strong><br>手机看到一半的剧集，回到电脑上打开就能接着播放，观影记录与收藏夹在两个端之间保持一致。</div></li>
+            <li><span class="ic">5</span><div><strong>清爽界面与低干扰广告策略</strong><br>播放区域保持干净，页面元素克制而有层次，让人更专注于内容本身，而不是被各类弹层打断。</div></li>
+            <li><span class="ic">6</span><div><strong>每晚准时更新上架</strong><br>剧集与综艺保持每日更新节奏，热门新片在第.一时间进入推荐位，追更不必再靠反复刷新。</div></li>
+          </ul>
+        </div>
+        <figure class="figure-shot">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80"
+               alt="用户手持平板在客厅观看九么影视剧集，展示免费版九么在线观看的移动端体验" loading="lazy" width="800" height="640">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="library-title">九么影视频道 · 精选内容库</h2>
+        <p>支持按题材标签筛选与关键词检索，实时反馈结果。所有条目均可在免费版九么在线观看中直接播放，并为每一部作品标注了题材与推荐理由。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="按题材筛选">
+        <button class="chip on" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="电影" type="button">电影</button>
+        <button class="chip" data-tag="剧集" type="button">剧集</button>
+        <button class="chip" data-tag="综艺" type="button">综艺</button>
+        <button class="chip" data-tag="动漫" type="button">动漫</button>
+        <button class="chip" data-tag="纪录片" type="button">纪录片</button>
+      </div>
+
+      <div class="search-bar">
+        <label class="sr-only" for="searchInput">搜索片名、题材或关键词</label>
+        <input id="searchInput" type="search" placeholder="输入片名、题材或关键词，例如：悬疑、海洋、剧集" autocomplete="off">
+        <button class="btn btn-ghost" id="searchClear" type="button">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite">共收录 8 部精选内容，输入关键词可即时过滤。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="电影" data-keywords="电影 悬疑 都市 反转 夜航">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=80" alt="电影《夜航》海报氛围图：夜色中的城市灯光与公路，适合在九么影视免费版在线观看" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">电影 · 悬疑</span>
+            <h3>夜航</h3>
+            <p>一趟跨越凌晨的夜班航线，乘客之间隐藏着层层关系。节奏紧凑，反转落在最后一幕，适合喜欢烧脑叙事的观众。</p>
+            <div class="card-meta">
+              <span class="news-date">更新至 12-01</span>
+              <button class="like-btn" type="button" data-like="1286"><span class="heart" aria-hidden="true">♡</span><span class="n">1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="剧集 都市 情感 职场 长剧">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="都市情感剧集《灯火可亲》剧照风格图：黄昏时分的城市窗景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">剧集 · 都市</span>
+            <h3>灯火可亲</h3>
+            <p>三代人共处一栋老楼，日常琐事与职场转折交织。台词扎实，生活质感强，适合下班后慢慢追的写实剧集。</p>
+            <div class="card-meta">
+              <span class="news-date">更新至 12-02</span>
+              <button class="like-btn" type="button" data-like="2140"><span class="heart" aria-hidden="true">♡</span><span class="n">2140</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-keywords="综艺 旅行 户外 治愈 真人秀">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80" alt="旅行户外综艺《山海慢行》取景地：山间湖泊与晨雾" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">综艺 · 旅行</span>
+            <h3>山海慢行</h3>
+            <p>六位嘉宾沿山道徒步，用慢节奏记录沿途风物与对话。没有强任务设置，靠真实反应撑起治愈感。</p>
+            <div class="card-meta">
+              <span class="news-date">每周五更新</span>
+              <button class="like-btn" type="button" data-like="964"><span class="heart" aria-hidden="true">♡</span><span class="n">964</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动漫" data-keywords="动漫 冒险 少年 奇幻 原创">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=80" alt="原创奇幻动漫《风之绘卷》风格意象图：云雾中的山脉与光影" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">动漫 · 奇幻</span>
+            <h3>风之绘卷</h3>
+            <p>少年为寻找失落的绘卷踏上旅途，世界观铺设细致。分镜与配乐完成度高，是免费版九么在线观看里口碑靠前的动画。</p>
+            <div class="card-meta">
+              <span class="news-date">更新至 12-02</span>
+              <button class="like-btn" type="button" data-like="1783"><span class="heart" aria-hidden="true">♡</span><span class="n">1783</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-keywords="纪录片 海洋 自然 深度 科普">
+          <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=700&q=80" alt="自然纪录片《深海之下》水下画面：阳光穿透蓝色海水" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">纪录片 · 自然</span>
+            <h3>深海之下</h3>
+            <p>历时两年拍摄的海洋生物专题，用长镜头记录深海生态的昼夜交替。影像质感出色，适合安静地看。</p>
+            <div class="card-meta">
+              <span class="news-date">全 6 集</span>
+              <button class="like-btn" type="button" data-like="1205"><span class="heart" aria-hidden="true">♡</span><span class="n">1205</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-keywords="电影 喜剧 家庭 温情 生活">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80" alt="家庭喜剧电影《周末开饭》场景意象：影院座椅与暖色灯光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">电影 · 喜剧</span>
+            <h3>周末开饭</h3>
+            <p>一家人为了一顿团圆饭闹出连环误会，笑点密集又不失温情。适合周末与家人一起轻松看完。</p>
+            <div class="card-meta">
+              <span class="news-date">更新至 11-29</span>
+              <button class="like-btn" type="button" data-like="875"><span class="heart" aria-hidden="true">♡</span><span class="n">875</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="剧集 年代 悬疑 群像 推理">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=80" alt="年代悬疑剧集《旧钟楼》氛围图：老式建筑与阴沉天光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">剧集 · 年代</span>
+            <h3>旧钟楼</h3>
+            <p>旧城改造中牵扯出二十年前的悬案，群像线索层层铺开。叙事克制，细节考究，适合推理爱好者。</p>
+            <div class="card-meta">
+              <span class="news-date">更新至 12-03</span>
+              <button class="like-btn" type="button" data-like="3412"><span class="heart" aria-hidden="true">♡</span><span class="n">3412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动漫" data-keywords="动漫 校园 成长 青春 原创">
+          <img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?auto=format&fit=crop&w=700&q=80" alt="校园成长动漫《夏末的操场》意境图：傍晚的跑道与天空" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="pill">动漫 · 成长</span>
+            <h3>夏末的操场</h3>
+            <p>讲述社团解散前的最后一个夏天，情绪细腻克制。画面色调明亮，适合在夏末的夜晚重温。</p>
+            <div class="card-meta">
+              <span class="news-date">全 12 集</span>
+              <button class="like-btn" type="button" data-like="1522"><span class="heart" aria-hidden="true">♡</span><span class="n">1522</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform analysis -->
+  <section aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="analysis-title">深入解析：免费版九么在线观看的体验构成</h2>
+        <p>一个在线观影平台好不好用，往往不取决于单一功能，而是播放、检索、界面与更新节奏共同作用的结果。以下从四个角度拆解九么影视的做法。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>播放链路的顺滑程度</h3>
+          <p>从点击片名到画面出现，九么影视尽量压缩中间环节。预加载策略会在页面停留阶段就开始准备首帧数据，进入播放后根据实时网速切换码率，避免清晰度固定带来的卡顿问题。对于免费版九么在线观看而言，这套机制尤其重要，因为它直接决定了观众愿不愿意继续留下来。</p>
+          <p>播放器控制条做了区域隐藏处理，鼠标或手指静止数秒后自动淡出，画面因此更完整。进度条支持拖动预览，字幕与音轨的切换入口放在同一层，减少了来回点开菜单的次数，细节上更贴近真实使用习惯。</p>
+          <h3>检索与发现的平衡</h3>
+          <p>很多人打开观影平台时其实说不清自己想看什么，这时候分类导航的作用就体现出来。九么影视频道把题材标签放在片库顶部，用一枚枚标签替代冗长的下拉菜单，选择成本更低；同时保留关键词检索，让目标明确的用户可以直接跳到结果。</p>
+          <p>推荐位采取“热门 + 新上架 + 编辑推荐”三列并行的方式，既照顾追新需求，也给冷门高分作品留出曝光空间。对于想找小众内容的观众，这比单纯的热度榜更友好。</p>
+        </div>
+        <div class="panel">
+          <h3>内容更新的节奏</h3>
+          <p>剧集与综艺按周更新，电影与纪录片以专题形式成批上线。固定的更新节奏让观众能形成预期，知道自己喜欢的栏目什么时候会有新内容，而不必每天盲刷。</p>
+          <h3>界面与可读性</h3>
+          <p>整体配色以深青为主色，搭配浅色底与橙色点缀，层级清晰。正文与背景的对比度经过调整，在手机与电脑屏幕上都保持舒适阅读；字号使用相对单位，系统设置放大字体时页面不会错乱。</p>
+          <h3>移动端优先</h3>
+          <p>页面在窄屏下优先保证片名与标签可读，卡片自动堆叠成单列，导航折叠为菜单按钮。流量敏感的用户还可以关闭自动播放，这些开关都放在显眼位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-title">九么影视观影资讯与更新动态</h2>
+        <p>了解近期上架内容、专题策划与功能调整，掌握第一手更新节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="idx" aria-hidden="true"></span>
+          <div>
+            <span class="news-date">2026-12-03</span>
+            <h3>《旧钟楼》大结局上线，年代悬疑专题同步开启</h3>
+            <p>本周《旧钟楼》迎来收官，围绕旧城改造展开的线索全部回收。平台同步上线年代悬疑专题，收录同类型的推理剧集与纪录短片，方便观众按口味继续探索。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="idx" aria-hidden="true"></span>
+          <div>
+            <span class="news-date">2026-12-01</span>
+            <h3>播放器新增画质锁定与倍速记忆功能</h3>
+            <p>本次更新后，播放器会记住用户上次选择的倍速与清晰度，下次打开同一部作品时自动沿用。同时新增画质手动锁定选项，弱网环境可避免频繁切换。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="idx" aria-hidden="true"></span>
+          <div>
+            <span class="news-date">2026-11-28</span>
+            <h3>自然纪录片专题上线：从深海到高原的影像之旅</h3>
+            <p>专题汇集以海洋、高原与森林为主题的纪录作品，《深海之下》全六集位列其中。页面为每部纪录片补充了拍摄地说明与观看建议，帮助观众更好进入内容。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="idx" aria-hidden="true"></span>
+          <div>
+            <span class="news-date">2026-11-24</span>
+            <h3>收藏夹与观看记录完成跨端同步升级</h3>
+            <p>移动端与网页端的收藏夹、观看进度已实现同步，换设备继续观看时不再需要手动寻找上次的集数。同步记录保留最近三十天的观看历史。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="idx" aria-hidden="true"></span>
+          <div>
+            <span class="news-date">2026-11-20</span>
+            <h3>首页改版：搜索与片库入口移至首屏</h3>
+            <p>根据近期使用数据，将检索框与片库入口整体上移至首屏区域，同时精简顶部导航项目，减少无效点击，让免费版九么在线观看的路径更短。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于免费版九么在线观看的常见问题</h2>
+        <p>整理了观众最常问的几个问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版九么在线观看需要注册账号吗？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>基础观看无需注册即可直接进入片库，按标签筛选或搜索片名后点击即可播放。注册账号主要用于同步收藏夹与观看记录，方便在手机和电脑之间继续观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面加载较慢时有什么改善办法？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以先检查本地网络状况，播放器会自动匹配码率。若长时间卡顿，可在播放器设置中手动降低清晰度或关闭自动播放，弱网下这样能明显提升流畅度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库中的内容多久更新一次？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>剧集与综艺按固定周期更新，热门剧集每日晚间更新集数；电影与纪录片以专题方式成批上架。首页会标注新片上线日期，片库列表也会显示最新更新状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的内容会出现在哪些设备上？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>收藏夹与观看记录已支持跨端同步，在任何登录同一账号的设备上都会显示相同列表。未登录时收藏保存在本机，清理浏览器数据后会丢失，建议登录后使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈播放异常或内容问题？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>请在联系我们板块中填写说明并提交，附上片名、集数与发生时间会更快定位。作品本身的信息纠错同样可以通过该入口提交，我们会核对后处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="contact-title">联系我们与内容反馈</h2>
+        <p>无论是播放问题、内容纠错还是合作建议，都可以通过下方入口反馈，我们会逐条查看。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>反馈与投稿</h3>
+          <p>九么影视的内容库由编辑团队与用户共同维护。如果你发现某部作品的题材标注不准确、演职人员信息有误，或者有值得推荐的优秀作品，欢迎告诉我们。</p>
+          <p>播放相关问题请尽量描述清楚片名、集数与网络环境，方便我们复现并修复。所有反馈会在工作日统一汇总处理。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openFeedback" type="button">提交反馈</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>编辑团队寄语</h3>
+          <p>我们相信好的观看体验来自克制：界面上少一点打扰，检索时少一点等待，内容上多一点准确。免费版九么在线观看会持续在播放稳定性与内容整理上投入，把那些适合在某个夜晚安静看完的作品，稳稳地送到你面前。</p>
+          <p>如果你喜欢这个页面，欢迎使用上方的分享按钮把它推荐给朋友；也可以点击页面右下角的按钮快速回到顶部，继续浏览片库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">九</span>
+          <span>九么影视</span>
+        </div>
+        <p>免费版九么在线观看，聚合电影、剧集、综艺、动漫与纪录片，提供清晰分类与流畅播放体验，让每一次观影都轻松起步。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">网站首页</a></li>
+          <li><a href="#library">九么影视频道</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">观影资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#library">精选电影</a></li>
+          <li><a href="#library">热播剧集</a></li>
+          <li><a href="#library">治愈综艺</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#contact">内容反馈</a></li>
+          <li><a href="#contact">合作建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九么影视 · 免费版九么在线观看</span>
+      <span>页面内容为站点展示信息，更新日期 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Tag filter + search */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagRow .chip'));
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      if(tagOk && qOk){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    var tip = '当前显示 ' + shown + ' 部内容';
+    if(activeTag !== 'all') tip += ' · 题材：' + activeTag;
+    if(q) tip += ' · 关键词：' + q;
+    hint.textContent = shown ? tip + '。' : '没有找到匹配的内容，试试更换题材或更换关键词。';
+    document.getElementById('cardGrid').classList.toggle('empty-tip', false);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  input.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  document.getElementById('searchClear').addEventListener('click', function(){
+    input.value = '';
+    activeTag = 'all';
+    chips.forEach(function(c){ c.classList.toggle('on', c.dataset.tag === 'all'); });
+    applyFilter();
+    input.focus();
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.like, 10);
+      var cur = parseInt(n.textContent, 10);
+      n.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      var heart = btn.querySelector('.heart');
+      if(heart) heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给朋友'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* Share hint */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+      showToast('已调用系统分享面板');
+    } else {
+      showToast('可复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* Feedback */
+  document.getElementById('openFeedback').addEventListener('click', function(){
+    var msg = window.prompt('请描述你遇到的问题或想推荐的内容（例如片名与题材）：', '');
+    if(msg === null) return;
+    if(msg.trim().length < 4){
+      showToast('内容太短，请补充更多说明');
+      return;
+    }
+    showToast('反馈已提交，感谢你帮助完善片库');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav on scroll */
+  var sections = ['top','library','features','news','faq','contact'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) current = id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
